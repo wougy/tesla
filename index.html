@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StreamFlix - Unlimited Entertainment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="hero">
+        <nav class="navbar">
+            <div class="brand">StreamFlix</div>
+            <div class="nav-actions">
+                <select aria-label="Language selector" class="language-select">
+                    <option value="tr">Türkçe</option>
+                    <option value="en">English</option>
+                </select>
+                <a class="btn btn-primary" href="#plans">Oturum Aç</a>
+            </div>
+        </nav>
+        <div class="hero-content">
+            <h1>Sınırsız Film, Dizi ve Dahası</h1>
+            <p>StreamFlix ile favori içeriklerini dilediğin cihazdan izle.</p>
+            <form class="cta-form">
+                <label for="cta-email" class="sr-only">E-posta adresinizi girin</label>
+                <input id="cta-email" type="email" name="email" placeholder="E-postanızı girin" required />
+                <button type="submit" class="btn btn-accent">Hemen Başlayın</button>
+            </form>
+            <span class="cta-note">Gönder tuşuna bastığınızda üyelik seçenekleri e-postanıza gönderilir.</span>
+        </div>
+        <div class="hero-overlay"></div>
+    </header>
+
+    <main>
+        <section class="feature" id="devices">
+            <div class="feature-text">
+                <h2>Her Yerde İzle</h2>
+                <p>Telefondan tablete, bilgisayardan akıllı televizyona kadar tüm cihazlarda StreamFlix keyfi sizinle.</p>
+            </div>
+            <div class="feature-media">
+                <img src="https://images.unsplash.com/photo-1525182008055-f88b95ff7980?auto=format&fit=crop&w=900&q=80" alt="Çeşitli cihazlarda film izleyen insanlar" />
+            </div>
+        </section>
+
+        <section class="feature reverse" id="download">
+            <div class="feature-text">
+                <h2>İndir &amp; Çevrimdışı İzle</h2>
+                <p>Favori bölümlerini dilediğin zaman indir ve internet bağlantısı olmadan keyfini çıkar.</p>
+            </div>
+            <div class="feature-media">
+                <img src="https://images.unsplash.com/photo-1581905764498-76a63f96cc02?auto=format&fit=crop&w=900&q=80" alt="Tablette video indirme ekranı" />
+            </div>
+        </section>
+
+        <section class="feature" id="profiles">
+            <div class="feature-text">
+                <h2>Aile Profilleri</h2>
+                <p>Her aile üyesi için kişiselleştirilmiş öneriler ve çocuklar için güvenli içerikler oluşturun.</p>
+            </div>
+            <div class="feature-media">
+                <img src="https://images.unsplash.com/photo-1584907797075-996b5aef87c6?auto=format&fit=crop&w=900&q=80" alt="Aile profilleri seçenekleri" />
+            </div>
+        </section>
+
+        <section class="plans" id="plans">
+            <h2>Planlarımız</h2>
+            <div class="plan-grid">
+                <article class="plan-card">
+                    <h3>Temel</h3>
+                    <p class="price">₺79,99/ay</p>
+                    <ul>
+                        <li>HD olmayan çözünürlük</li>
+                        <li>Tek cihazda izleme</li>
+                        <li>Sınırsız film ve dizi</li>
+                    </ul>
+                    <button class="btn btn-outline">Planı Seç</button>
+                </article>
+                <article class="plan-card popular">
+                    <span class="badge">En Popüler</span>
+                    <h3>Standart</h3>
+                    <p class="price">₺119,99/ay</p>
+                    <ul>
+                        <li>Full HD kalite</li>
+                        <li>İki cihazda eşzamanlı izleme</li>
+                        <li>Çevrimdışı indirme</li>
+                    </ul>
+                    <button class="btn btn-accent">Planı Seç</button>
+                </article>
+                <article class="plan-card">
+                    <h3>Premium</h3>
+                    <p class="price">₺159,99/ay</p>
+                    <ul>
+                        <li>4K Ultra HD</li>
+                        <li>Dört cihazda izleme</li>
+                        <li>Öncelikli destek</li>
+                    </ul>
+                    <button class="btn btn-outline">Planı Seç</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="faq" id="faq">
+            <h2>Sık Sorulan Sorular</h2>
+            <div class="accordion" data-accordion>
+                <button class="accordion-item" aria-expanded="false">
+                    <span>StreamFlix nedir?</span>
+                    <span class="icon">+</span>
+                    <div class="panel">
+                        StreamFlix, binlerce film ve diziyi internet bağlantısı ile izleyebileceğiniz çevrimiçi yayın platformudur.
+                    </div>
+                </button>
+                <button class="accordion-item" aria-expanded="false">
+                    <span>Üyeliği nasıl iptal ederim?</span>
+                    <span class="icon">+</span>
+                    <div class="panel">
+                        Hesap ayarları bölümünden aboneliğinizi dilediğiniz zaman iptal edebilirsiniz. Herhangi bir taahhüt yoktur.
+                    </div>
+                </button>
+                <button class="accordion-item" aria-expanded="false">
+                    <span>Ne tür içerikler mevcut?</span>
+                    <span class="icon">+</span>
+                    <div class="panel">
+                        Dram, aksiyon, belgesel ve çocuk içerikleri dahil olmak üzere geniş bir içerik arşivine sahiptir.
+                    </div>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Sorularınız mı var? <a href="mailto:support@streamflix.com">support@streamflix.com</a></p>
+        <div class="footer-links">
+            <a href="#faq">SSS</a>
+            <a href="#plans">Planlar</a>
+            <a href="#devices">Cihazlar</a>
+            <a href="#">Gizlilik</a>
+        </div>
+        <p class="copyright">© 2024 StreamFlix. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
